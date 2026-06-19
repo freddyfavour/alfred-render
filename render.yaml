@@ -1,0 +1,5 @@
+services:
+  - type: worker
+    name: alfred-agent
+    env: docker
+    plan: starter
